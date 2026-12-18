@@ -1,6 +1,7 @@
 # Loop Contract — paste-image
 
 pre-approved-unattended-spec: yes
+gate-fingerprint: sha256:11c054cd1a915e3bcd12316ba57f1829b8a1fd72e21b0d9d6fcf0d3792c388a1
 
 ## Goal
 Verify the implementation of specs/paste-image/spec.md (Cmd+V attaches a clipboard image in Claude Code / Antigravity panels) against its `## Requirements`. Implementation is complete; start by verifying.

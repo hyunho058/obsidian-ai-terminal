@@ -1,6 +1,7 @@
 # Loop Contract — solarized-terminal-colors
 
 pre-approved-unattended-spec: yes
+gate-fingerprint: sha256:71632a2183cd5f22838710a82a1b827d5857616668721c242e184d63faac9967
 
 ## Goal
 Verify the implementation of specs/solarized-terminal-colors/spec.md (Solarized Dark / Light Terminal colors) against its ## Requirements. Implementation is already complete — verify first, do not redo the work.
